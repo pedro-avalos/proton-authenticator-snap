@@ -30,6 +30,7 @@ apps:
       - hardware-observe
       - home
       - network
+      - network-status
       - password-manager-service
       - removable-media
       - u2f-devices
